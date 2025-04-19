@@ -3,12 +3,18 @@
 https://github.com/user-attachments/assets/53e6d355-389b-4335-b5eb-bf8c0bf4c091
 
 # B0
+## Three Keys
+https://github.com/user-attachments/assets/2aba3fea-1ce5-4a02-b532-8216baf44318
+
 ## Note
 ![image](https://github.com/user-attachments/assets/14c81016-9b75-41de-9bb2-88d912ddad6a)
 
 # B1
-## Gem
+## Right-side B0 access
 https://github.com/user-attachments/assets/f109d38f-63d3-4dff-b24d-47e4f2b3f364
+
+## Gem
+https://github.com/user-attachments/assets/9e16066f-bf50-4865-8a64-564b830ff088
 
 # B2
 ## Gem, Star
@@ -23,6 +29,10 @@ https://github.com/user-attachments/assets/041f4c23-6553-4f17-b1d7-f9c71b9ef7dc
 
 ## Note
 ![image](https://github.com/user-attachments/assets/c82385ba-3b74-43eb-8e32-ef7ba31ea335)
+
+# B4
+## Star, Key, D4 Star
+https://github.com/user-attachments/assets/5b508898-a357-47f2-a0b6-d9dfd1b5236e
 
 # C0
 ## Rune stone, gem
