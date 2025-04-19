@@ -31,7 +31,7 @@ https://github.com/user-attachments/assets/041f4c23-6553-4f17-b1d7-f9c71b9ef7dc
 ![image](https://github.com/user-attachments/assets/c82385ba-3b74-43eb-8e32-ef7ba31ea335)
 
 # B4
-## Star, Key, D4 Star
+## Star, Key, C4 Star
 https://github.com/user-attachments/assets/98280de3-86d5-41d7-81c7-f0bd0109782b
 
 # C0
