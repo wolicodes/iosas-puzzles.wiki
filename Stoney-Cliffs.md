@@ -32,7 +32,7 @@ https://github.com/user-attachments/assets/041f4c23-6553-4f17-b1d7-f9c71b9ef7dc
 
 # B4
 ## Star, Key, D4 Star
-https://github.com/user-attachments/assets/5b508898-a357-47f2-a0b6-d9dfd1b5236e
+https://github.com/user-attachments/assets/98280de3-86d5-41d7-81c7-f0bd0109782b
 
 # C0
 ## Rune stone, gem
