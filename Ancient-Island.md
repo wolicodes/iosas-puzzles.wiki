@@ -1,17 +1,21 @@
 # B3
-https://github.com/user-attachments/assets/2ee9e204-87cf-4a9b-a074-c5d5c070eeef
+https://github.com/user-attachments/assets/a1413cfa-4f58-4c43-8bc2-60f46021616d
 
 # B2
 https://github.com/user-attachments/assets/6e7fe382-71ad-4bbc-8f87-2ee564d2c508
 
 # A2
-https://github.com/user-attachments/assets/fb433a41-bb8f-45dd-a8b6-a23a530bc785
+https://github.com/user-attachments/assets/0ef29b59-cb54-466a-b2e0-5af41d563093
 
 # A3
 https://github.com/user-attachments/assets/9694146d-1aad-4bc8-b54b-ef2a998ff488
 
+Uploading 2025-04-19 16-56-37.mp4…
+
+
+
 # C2
-https://github.com/user-attachments/assets/9eca6b49-b155-404e-87c7-e00175c08657
+
 
 # C3
 https://github.com/user-attachments/assets/09143b62-a91e-4383-94ee-a3e6d8a997b7
