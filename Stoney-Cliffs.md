@@ -10,6 +10,13 @@ https://github.com/user-attachments/assets/53e6d355-389b-4335-b5eb-bf8c0bf4c091
 ## Puzzle
 https://github.com/user-attachments/assets/f109d38f-63d3-4dff-b24d-47e4f2b3f364
 
+# B2
+## Puzzle
+https://github.com/user-attachments/assets/e736985d-2af7-4d31-8a66-59daa06c8ad6
+
+## Note
+![image](https://github.com/user-attachments/assets/8a23760e-24c9-43aa-8734-4aaa70431100)
+
 # B3
 ## Puzzle
 https://github.com/user-attachments/assets/041f4c23-6553-4f17-b1d7-f9c71b9ef7dc
