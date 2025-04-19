@@ -2,8 +2,19 @@
 ## Half-moon switch
 ![image](https://github.com/user-attachments/assets/6ceb36c0-94a6-4690-a12b-b852e25470ec)
 
+# B1
+## Star
+https://github.com/user-attachments/assets/446b13af-22df-4bd9-b0e8-74faa33eaa12
+
+## Key
+https://github.com/user-attachments/assets/843bca66-cbfd-46e8-a438-eef49166cc28
+
 # B2
 ![image](https://github.com/user-attachments/assets/ff2253c8-2f29-4193-8387-9008709626d6)
+
+# C1
+## Claws, Star, Key, Gem
+https://github.com/user-attachments/assets/86baa502-64df-4921-b029-41d2cd78b587
 
 # C3
 ## Star
