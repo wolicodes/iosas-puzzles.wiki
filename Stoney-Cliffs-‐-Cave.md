@@ -10,6 +10,7 @@ https://github.com/user-attachments/assets/446b13af-22df-4bd9-b0e8-74faa33eaa12
 https://github.com/user-attachments/assets/843bca66-cbfd-46e8-a438-eef49166cc28
 
 # B2
+## B1 access
 ![image](https://github.com/user-attachments/assets/ff2253c8-2f29-4193-8387-9008709626d6)
 
 # C1
@@ -21,6 +22,7 @@ https://github.com/user-attachments/assets/86baa502-64df-4921-b029-41d2cd78b587
 https://github.com/user-attachments/assets/dae6c89f-8142-418d-9165-7f330167a72e
 
 # D1
+## Passage
 ![image](https://github.com/user-attachments/assets/ba07e1b6-f25d-40e0-9005-0c41f602cc03)
 
 # D2
