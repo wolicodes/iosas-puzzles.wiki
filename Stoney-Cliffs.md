@@ -13,11 +13,11 @@ https://github.com/user-attachments/assets/2aba3fea-1ce5-4a02-b532-8216baf44318
 ## Right-side B0 access
 https://github.com/user-attachments/assets/f109d38f-63d3-4dff-b24d-47e4f2b3f364
 
-## Gem
+## Topaz
 https://github.com/user-attachments/assets/9e16066f-bf50-4865-8a64-564b830ff088
 
 # B2
-## Gem, Star
+## Topaz, Star
 https://github.com/user-attachments/assets/e736985d-2af7-4d31-8a66-59daa06c8ad6
 
 ## Note
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/041f4c23-6553-4f17-b1d7-f9c71b9ef7dc
 https://github.com/user-attachments/assets/98280de3-86d5-41d7-81c7-f0bd0109782b
 
 # C0
-## Rune stone, gem
+## Topaz rune stone, Topaz
 https://github.com/user-attachments/assets/2f241b72-df54-46b4-983e-eb1f6ee79071
 
 ## Star, Key
@@ -49,14 +49,14 @@ https://github.com/user-attachments/assets/070dcba9-20ca-487f-b644-207572487d57
 ![image](https://github.com/user-attachments/assets/6b60d33b-9c51-4feb-9e35-aae22de4ec6b)
 
 # C2
-## Right Gem
+## Right Topaz
 https://github.com/user-attachments/assets/1a2f3a18-0315-49e0-8e74-ad89bc05761e
 
-## Left Gem
+## Left Topaz
 https://github.com/user-attachments/assets/46d84e5f-6204-49ca-ba4d-caa59c3a1aeb
 
 # C3
-## Two Gems
+## Two Topazes
 https://github.com/user-attachments/assets/141795e0-a829-40bc-be23-d540afce3999
 
 # D1
@@ -67,7 +67,7 @@ https://github.com/user-attachments/assets/8fdf6655-4cc0-4f64-8416-2e39af2291ea
 ![image](https://github.com/user-attachments/assets/ef051226-3f6e-4bf8-9a78-928752cfd5f5)
 
 # D2
-## Gem
+## Topaz
 https://github.com/user-attachments/assets/684a0f15-3020-45eb-96ff-d46923dc5619
 
 # D4
@@ -78,6 +78,6 @@ https://github.com/user-attachments/assets/684a0f15-3020-45eb-96ff-d46923dc5619
 https://github.com/user-attachments/assets/c56f139c-71e5-4326-942d-f83865f959fb
 
 # E1
-## Black Gem
+## Obsidian
 https://github.com/user-attachments/assets/4850ad9e-40fc-461e-8e09-b2d64e00aa48
 
