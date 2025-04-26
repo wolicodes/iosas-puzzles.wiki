@@ -1,5 +1,5 @@
 # A3
-## Half-moon switch
+## Blue Tablet switch
 ![image](https://github.com/user-attachments/assets/6ceb36c0-94a6-4690-a12b-b852e25470ec)
 
 # B1
@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/843bca66-cbfd-46e8-a438-eef49166cc28
 ![image](https://github.com/user-attachments/assets/ff2253c8-2f29-4193-8387-9008709626d6)
 
 # C1
-## Claws, Star, Key, Gem
+## Claws, Star, Key, Topaz
 https://github.com/user-attachments/assets/86baa502-64df-4921-b029-41d2cd78b587
 
 # C3
@@ -30,9 +30,9 @@ https://github.com/user-attachments/assets/dae6c89f-8142-418d-9165-7f330167a72e
 ![image](https://github.com/user-attachments/assets/c4ee2d18-bfc3-4c9a-8665-e692e5128da0)
 
 # E1
-## Star, Half-moon switch
+## Star, Blue Tablet switch
 https://github.com/user-attachments/assets/125c3679-df08-4ec4-bd7d-d8faf23ab034
 
 # E4
-## Half-moon switch
+## Blue Tablet switch
 ![image](https://github.com/user-attachments/assets/c5bd9188-c4b7-496c-bf83-016aaedad17b)
