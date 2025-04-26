@@ -74,7 +74,7 @@ https://github.com/user-attachments/assets/684a0f15-3020-45eb-96ff-d46923dc5619
 ## Note
 ![image](https://github.com/user-attachments/assets/d8e6bc21-eb16-418c-af8d-e894e5fe7986)
 
-## Jellyfish
+## Secret Eye
 https://github.com/user-attachments/assets/c56f139c-71e5-4326-942d-f83865f959fb
 
 # E1
