@@ -91,9 +91,9 @@ https://github.com/user-attachments/assets/4850ad9e-40fc-461e-8e09-b2d64e00aa48
 ## Gold Tablet switch
 ![image](https://github.com/user-attachments/assets/4d27c154-ff52-48b5-bcf4-18babd359ceb)
 
-## Unreachable rooms
-# D0
+# Unreachable rooms
+## D0
 ![20250426230723_1](https://github.com/user-attachments/assets/a94ff70d-043c-44c2-8c03-d164f5aeee19)
 
-#D3
+## D3
 ![20250426230822_2](https://github.com/user-attachments/assets/318ceae0-088a-43e9-bcaf-0b3e9f20c951)
