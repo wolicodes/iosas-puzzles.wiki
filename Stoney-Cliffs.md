@@ -1,5 +1,5 @@
 # A1
-# Gold Tablet switch
+## Gold Tablet switch
 ![image](https://github.com/user-attachments/assets/c5025467-d549-49d2-af09-dd2719e6ca3f)
 
 # A3
@@ -85,6 +85,8 @@ https://github.com/user-attachments/assets/684a0f15-3020-45eb-96ff-d46923dc5619
 https://github.com/user-attachments/assets/c56f139c-71e5-4326-942d-f83865f959fb
 
 # E1
-## Obsidian
+## Secret Eye (D1 Obsidian)
 https://github.com/user-attachments/assets/4850ad9e-40fc-461e-8e09-b2d64e00aa48
 
+## Gold Tablet switch
+![image](https://github.com/user-attachments/assets/4d27c154-ff52-48b5-bcf4-18babd359ceb)
