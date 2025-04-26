@@ -1,6 +1,13 @@
+# A1
+# Gold Tablet switch
+![image](https://github.com/user-attachments/assets/c5025467-d549-49d2-af09-dd2719e6ca3f)
+
 # A3
 ## Star
 https://github.com/user-attachments/assets/53e6d355-389b-4335-b5eb-bf8c0bf4c091
+
+## Gold Tablet switch
+![image](https://github.com/user-attachments/assets/5f06fc1a-cb12-4ae9-90a1-e431ed804449)
 
 # B0
 ## Three Keys
