@@ -30,8 +30,14 @@ https://github.com/user-attachments/assets/dae6c89f-8142-418d-9165-7f330167a72e
 ![image](https://github.com/user-attachments/assets/c4ee2d18-bfc3-4c9a-8665-e692e5128da0)
 
 # E1
-## Star, Blue Tablet switch
+## Star
 https://github.com/user-attachments/assets/125c3679-df08-4ec4-bd7d-d8faf23ab034
+
+## Blue Tablet switch
+![image](https://github.com/user-attachments/assets/5eb00876-3c24-404c-96f4-fab886c8973a)
+
+## Secret Eye (E2 Key)
+![image](https://github.com/user-attachments/assets/d6c88fa7-1dcd-4517-8fe7-ea4b06b43897)
 
 # E4
 ## Blue Tablet switch
